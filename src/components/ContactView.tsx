@@ -7,14 +7,10 @@ export function ContactView() {
   const [copiedLink, setCopiedLink] = useState<string | null>(null);
 
   const socials = [
-    { name: 'LinkedIn', url: 'https://LinkedIn.com/in/masabeer', handle: '@masabeer', icon: Linkedin },
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/in/masabeer/', handle: '@masabeer', icon: Linkedin },
     { name: 'GitHub', url: 'https://github.com/sabeerhub', handle: 'sabeerhub', icon: Github },
-    { name: 'Medium', url: 'https://medium.com/@masabeer', handle: '@masabeer', icon: BookOpen },
-    { name: 'Twitter / X', url: 'https://x.com/_msabeer_', handle: '@_msabeer_', icon: Twitter },
-    { name: 'YouTube', url: 'https://youtube.com/@sabeer-io', handle: '@sabeer-io', icon: Youtube },
-    { name: 'Instagram', url: 'https://instagram.com/_m.sabeer_', handle: '@_m.sabeer_', icon: Instagram },
-    { name: 'TikTok', url: 'https://tiktok.com/@_m.sabeer_', handle: '@_m.sabeer_', icon: MessageSquare },
-    { name: 'Telegram', url: 'https://t.me/sabeer_xt', handle: '@sabeer_xt', icon: MessageSquare }
+    { name: 'Twitter / X', url: 'https://x.com/_svbeer', handle: '@_svbeer', icon: Twitter },
+    { name: 'DEV', url: 'https://dev.to/sabeer', handle: '@sabeer', icon: BookOpen }
   ];
 
   const handleCopyCode = (code: string, id: string) => {
@@ -48,8 +44,8 @@ export function ContactView() {
     },
     {
       id: "anchor-text-3",
-      anchorText: "Sabeer-Verse fintech",
-      html: `<a href="https://sabeer-ai.vercel.app/projects/zero-bank" title="Sabeer-Verse Zero Bank" target="_blank">Zero Bank Case Study</a>`
+      anchorText: "Submitiv by Sabeer",
+      html: `<a href="https://sabeer-ai.vercel.app/projects/submitiv" title="Submitiv by Mustapha Abdulsalam (Sabeer)" target="_blank">Submitiv Case Study</a>`
     }
   ];
 
@@ -190,12 +186,12 @@ export function ContactView() {
           {/* Backlink Code share */}
           <div className="border border-zinc-150 bg-zinc-50/50 rounded-xl p-5 space-y-4" id="backlinks-generator">
             <div className="flex items-center justify-between">
-              <span className="text-[10px] font-mono text-zinc-500 font-bold uppercase tracking-wider block">Link to Sabeer-Verse</span>
+              <span className="text-[10px] font-mono text-zinc-500 font-bold uppercase tracking-wider block">Share this site</span>
               <span className="text-[9px] bg-zinc-100 text-zinc-650 px-1.5 py-0.5 font-mono rounded font-semibold">SHARE</span>
             </div>
             
             <p className="text-[11px] text-zinc-500 font-sans leading-relaxed">
-              If you would like to recommend or link to Sabeer-Verse on your website, blog, or readme files, you can copy the helper HTML code snippet below:
+              Want to link to this site? Copy a snippet below:
             </p>
 
             <div className="space-y-3 pt-2" id="codes-container select-all">

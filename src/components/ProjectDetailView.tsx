@@ -80,7 +80,7 @@ export function ProjectDetailView({ projectId, navigate }: ProjectDetailViewProp
             {project.featured && (
               <span className="text-[10px] font-mono font-semibold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded flex items-center gap-1">
                 <Sparkles size={10} />
-                <span>Primary Entity Showcase</span>
+                <span>Project</span>
               </span>
             )}
           </div>
@@ -129,7 +129,7 @@ export function ProjectDetailView({ projectId, navigate }: ProjectDetailViewProp
           <div className="space-y-4" id="architecture-area">
             <h3 className="text-xs font-mono font-bold text-zinc-400 uppercase tracking-wider flex items-center gap-1.5">
               <Cpu size={14} className="text-zinc-500" />
-              02 / Technical Architecture
+              02 / How it works
             </h3>
             
             <ul className="space-y-2 font-sans text-sm text-[#444]" id="architecture-list">
@@ -242,7 +242,7 @@ export function ProjectDetailView({ projectId, navigate }: ProjectDetailViewProp
           onClick={() => navigate('/')}
           className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors flex items-center space-x-1"
         >
-          <span>← Back to Primary Entity (Home)</span>
+          <span>← Back home</span>
         </button>
 
         <button

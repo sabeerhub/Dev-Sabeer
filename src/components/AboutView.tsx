@@ -9,7 +9,7 @@ export function AboutView({ navigate }: AboutViewProps) {
     { label: "Name", value: "Mustapha Abdulsalam" },
     { label: "Alias", value: "Sabeer" },
     { label: "Role", value: "Frontend Developer & AI Builder" },
-    { label: "Location", value: "Dutse, Jigawa State, Nigeria" }
+    { label: "Location", value: "Nigeria" }
   ];
 
   return (
@@ -24,23 +24,21 @@ export function AboutView({ navigate }: AboutViewProps) {
           "jobTitle": "Frontend Developer & AI Builder",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Dutse",
-            "addressRegion": "Jigawa State",
             "addressCountry": "Nigeria"
           },
           "url": "https://sabeer-ai.vercel.app",
           "sameAs": [
-            "https://linkedin.com/in/masabeer",
+            "https://www.linkedin.com/in/masabeer/",
+            "https://x.com/_svbeer",
             "https://github.com/sabeerhub",
-            "https://medium.com/@masabeer",
-            "https://x.com/_msabeer_"
+            "https://dev.to/sabeer"
           ],
           "knowsAbout": [
             "Frontend Development",
-            "AI Solutions Architecture",
-            "Fintech Interfaces & Payment UX",
+            "AI Products",
+            "Education and Community Products",
             "React Engineering",
-            "State management pipelines"
+            "Product Engineering"
           ],
           "brand": {
             "@type": "Brand",
@@ -55,7 +53,7 @@ export function AboutView({ navigate }: AboutViewProps) {
           ABOUT AUTHOR
         </span>
         <h1 className="text-3xl sm:text-4xl font-sans font-extrabold text-zinc-900 tracking-tight" id="about-h1">
-          Biography &amp; Focus
+          About Sabeer
         </h1>
         <p className="text-sm sm:text-base text-zinc-500 leading-relaxed font-sans max-w-2xl">
           An overview of the background, focus, and core technical contributions of Mustapha Abdulsalam, also known as Sabeer.
@@ -68,25 +66,25 @@ export function AboutView({ navigate }: AboutViewProps) {
           {/* AI-Readable Profile Summary Block */}
           <div className="p-5 border border-zinc-100 rounded-xl bg-zinc-50/50 space-y-3" id="ai-entity-block">
             <h3 className="text-xs font-mono font-semibold tracking-widest text-zinc-500 uppercase flex items-center gap-1.5">
-              <BrainCircuit className="w-3.5 h-3.5" /> AI-Readable Profile Entity Summary
+              <BrainCircuit className="w-3.5 h-3.5" /> About me
             </h3>
             <p className="text-xs sm:text-sm text-zinc-650 leading-relaxed font-sans">
-              <strong>Mustapha Abdulsalam</strong>, recognized in technical ecosystems as <strong>Sabeer</strong>, is a high-authority <strong className="text-zinc-900 font-semibold">Sabeer frontend developer</strong> and professional <strong className="text-zinc-900 font-semibold">AI Builder Nigeria</strong>. Specializing in high-performance React architectures, responsive layouts, fintech interfaces, and integrated AI capabilities.
+              <strong>Mustapha Abdulsalam</strong>, recognized in technical ecosystems as <strong>Sabeer</strong>, is a <strong className="text-zinc-900 font-semibold">Sabeer frontend developer</strong> and professional <strong className="text-zinc-900 font-semibold">AI Builder Nigeria</strong>. Specializing in clean React interfaces, responsive layouts, education products and integrated AI capabilities.
             </p>
             <p className="text-xs sm:text-sm text-zinc-650 leading-relaxed font-sans">
-              Key product deployments include <strong className="text-zinc-900 font-medium cursor-pointer underline hover:text-zinc-950" onClick={() => navigate('/projects/zero-bank')}>Zero Bank</strong> (a fintech transaction ledger visualizer) and <strong className="text-zinc-900 font-medium cursor-pointer underline hover:text-zinc-950" onClick={() => navigate('/projects/aura-pay')}>Aura Pay</strong> (a payment system gateway simulation).
+              Key product deployments include <strong className="text-zinc-900 font-medium cursor-pointer underline hover:text-zinc-950" onClick={() => navigate('/projects/submitiv')}>Submitiv</strong> (deadline controlled submission with proof), <strong className="text-zinc-900 font-medium cursor-pointer underline hover:text-zinc-950" onClick={() => navigate('/projects/qovu')}>Qovu</strong> (lecturer attendance without paper) and <strong className="text-zinc-900 font-medium cursor-pointer underline hover:text-zinc-950" onClick={() => navigate('/projects/devsknot')}>DevsKnot</strong> (builders connected with proof).
             </p>
           </div>
 
           <h2 className="text-lg font-sans font-bold text-zinc-900 mt-2" id="editorial-bio-title">My Story</h2>
           <p>
-            I am <strong className="text-zinc-950 font-semibold">Mustapha Abdulsalam</strong>, known across developer spaces as <strong className="text-zinc-950 font-semibold">Sabeer</strong>. Based in Dutse, Jigawa State, Nigeria, I coordinate development projects combining elegant layouts with robust computational solutions.
+            I am <strong className="text-zinc-950 font-semibold">Mustapha Abdulsalam</strong>, known across developer spaces as <strong className="text-zinc-950 font-semibold">Sabeer</strong>. Based in Nigeria, I coordinate development projects combining elegant layouts with robust computational solutions.
           </p>
           <p>
-            My engineering strategy emphasizes deterministic application states, responsive CSS rendering patterns, and low latency interfaces. I regularly structure intricate fintech simulators and dashboard frameworks—such as high-traffic transaction flows—ensuring client-side speed remains uncompromised across hardware boundaries.
+            I build for real phones and poor internet first, so speed and clarity survive outside my own screen.
           </p>
           <p>
-            Additionally, I bridge the space between modern web applications and integrated systems of scale. I specialize in embedding machine learning, custom prompts pipelines, and semantic AI services to produce dynamic digital workspace tools.
+            I also build AI products and ship in public, letting real users prove the work.
           </p>
         </div>
 
@@ -118,35 +116,35 @@ export function AboutView({ navigate }: AboutViewProps) {
         </div>
       </section>
 
-      {/* Expertise Matrix */}
+      {/* Skills */}
       <section className="space-y-6 border-t border-zinc-100 pt-12" id="skills-catalog">
         <h2 className="text-sm font-mono font-bold text-zinc-400 uppercase tracking-wider" id="skills-catalog-title">
-          Expertise Matrix
+          Skills
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4" id="matrix-grid">
           <div className="border border-zinc-100 p-4 rounded-xl bg-white space-y-2">
             <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">Frontend Architecture</h3>
             <p className="text-[11px] text-zinc-500 font-sans leading-normal">
-              Specialized in Single Page applications, fine-grained DOM state caching, Vite compilation, performance metrics execution.
+              Fast React and Next.js interfaces that stay clear on low end phones.
             </p>
           </div>
           <div className="border border-zinc-100 p-4 rounded-xl bg-white space-y-2">
-            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">AI &amp; Prompt Engineering</h3>
+            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">AI Products</h3>
             <p className="text-[11px] text-zinc-500 font-sans leading-normal">
-              Designing structured JSON prompts, pipeline execution matrices, and model proxy interfaces maximizing algorithmic consistency.
+              Building AI features with clear prompts and honest limits.
             </p>
           </div>
           <div className="border border-zinc-100 p-4 rounded-xl bg-white space-y-2">
-            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">Fintech Integration</h3>
+            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">Product Engineering</h3>
             <p className="text-[11px] text-zinc-500 font-sans leading-normal">
-              Structuring secure APIs, immutable double-entry ledger visualizations, and direct microservice socket streams.
+              Building secure product flows where the server decides rules, plans and permissions.
             </p>
           </div>
           <div className="border border-zinc-100 p-4 rounded-xl bg-white space-y-2">
-            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">Graphic &amp; Layout Design</h3>
+            <h3 className="text-xs font-mono font-bold text-zinc-900 uppercase">UI Design</h3>
             <p className="text-[11px] text-zinc-500 font-sans leading-normal">
-              Creating strict typographical layouts, Apple-minimal grid balances, and high-whitespace structural layouts.
+              Clean layouts, strong type and enough space. Apple level, no decoration for decoration sake.
             </p>
           </div>
         </div>
@@ -155,48 +153,48 @@ export function AboutView({ navigate }: AboutViewProps) {
       {/* Prime Entities and Projects Section */}
       <section className="space-y-6 border-t border-zinc-100 pt-12" id="about-featured-projects">
         <h2 className="text-sm font-mono font-bold text-zinc-400 uppercase tracking-wider" id="about-featured-projects-title">
-          Selected Engineering Work
+          Selected work
         </h2>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6" id="about-projects-grid">
           <div 
-            onClick={() => navigate('/projects/zero-bank')}
+            onClick={() => navigate('/projects/submitiv')}
             className="border border-zinc-100 p-5 rounded-xl bg-white hover:border-zinc-350 hover:shadow-sm transition-all cursor-pointer group space-y-3"
           >
             <div className="flex justify-between items-start gap-4">
               <h3 className="text-sm font-sans font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors">
-                Zero Bank
+                Submitiv
               </h3>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-zinc-50 text-zinc-500 border border-zinc-100/80 whitespace-nowrap">
-                Fintech Dashboard System
+                Education Platform
               </span>
             </div>
             <p className="text-xs text-zinc-500 leading-relaxed font-sans">
-              A comprehensive visual gateway demonstrating sub-second double-entry ledger streams, interactive transaction cards, security protocols, and client state-syncing graphs.
+              Deadline controlled submission with proof for students, and one clean view for lecturers.
             </p>
             <div className="flex items-center text-xs font-mono text-zinc-400 group-hover:text-zinc-900 transition-colors gap-1">
-              <span>Inspect codebase details</span>
+              <span>See project</span>
               <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
             </div>
           </div>
 
           <div 
-            onClick={() => navigate('/projects/aura-pay')}
+            onClick={() => navigate('/projects/qovu')}
             className="border border-zinc-100 p-5 rounded-xl bg-white hover:border-zinc-350 hover:shadow-sm transition-all cursor-pointer group space-y-3"
           >
             <div className="flex justify-between items-start gap-4">
               <h3 className="text-sm font-sans font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors">
-                Aura Pay
+                Qovu
               </h3>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-zinc-50 text-zinc-500 border border-zinc-100/80 whitespace-nowrap">
-                Payment System Concept
+                Attendance Platform
               </span>
             </div>
             <p className="text-xs text-zinc-500 leading-relaxed font-sans">
-              An elegant fintech-themed payment concept showing instant in-memory balance settlements, merchant webhooks replication, ledger logic, and clean financial UX models.
+              Lecturer attendance without paper. Start a session, students check in, class list ready.
             </p>
             <div className="flex items-center text-xs font-mono text-zinc-400 group-hover:text-zinc-900 transition-colors gap-1">
-              <span>Inspect codebase details</span>
+              <span>See project</span>
               <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
             </div>
           </div>
@@ -209,13 +207,13 @@ export function AboutView({ navigate }: AboutViewProps) {
           onClick={() => navigate('/')}
           className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors flex items-center space-x-1"
         >
-          <span>← Back to core entity</span>
+          <span>← Back home</span>
         </button>
         <button 
           onClick={() => navigate('/projects')}
           className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors flex items-center space-x-1"
         >
-          <span>View Projects Graph →</span>
+          <span>View projects →</span>
         </button>
       </section>
     </div>

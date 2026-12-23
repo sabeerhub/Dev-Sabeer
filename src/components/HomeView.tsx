@@ -30,10 +30,10 @@ export function HomeView({ navigate }: HomeViewProps) {
         {/* SEO Paragraph */}
         <div className="space-y-4 max-w-2xl text-[#444] text-base sm:text-lg leading-relaxed font-sans" id="seo-brand-text">
           <p>
-            I am <strong className="text-zinc-950 font-semibold">Mustapha Abdulsalam</strong>, also known as <strong className="text-zinc-950 font-semibold">Sabeer</strong>. As a frontend developer and AI builder in Nigeria, I craft high-performance web applications and intelligent interfaces with absolute pixel precision.
+            I am <strong className="text-zinc-950 font-semibold">Mustapha Abdulsalam</strong>, also known as <strong className="text-zinc-950 font-semibold">Sabeer</strong>. As a frontend developer and AI builder in Nigeria, I build clean, fast web products for real phones and real networks.
           </p>
           <p>
-            Explore my featured work, including the <span className="text-zinc-950 font-medium cursor-pointer underline decoration-zinc-300 hover:decoration-zinc-855 transition-colors" onClick={() => navigate('/projects/zero-bank')}>Zero Bank fintech project</span> and <span className="text-zinc-950 font-medium cursor-pointer underline decoration-zinc-300 hover:decoration-zinc-855 transition-colors" onClick={() => navigate('/projects/aura-pay')}>Aura Pay</span>.
+            Explore my featured work, including the <span className="text-zinc-950 font-medium cursor-pointer underline decoration-zinc-300 hover:decoration-zinc-855 transition-colors" onClick={() => navigate('/projects/submitiv')}>Submitiv</span>, <span className="text-zinc-950 font-medium cursor-pointer underline decoration-zinc-300 hover:decoration-zinc-855 transition-colors" onClick={() => navigate('/projects/qovu')}>Qovu</span> and <span className="text-zinc-950 font-medium cursor-pointer underline decoration-zinc-300 hover:decoration-zinc-855 transition-colors" onClick={() => navigate('/projects/devsknot')}>DevsKnot</span>.
           </p>
         </div>
 
@@ -59,11 +59,11 @@ export function HomeView({ navigate }: HomeViewProps) {
       <section className="bg-[#ffffff] border border-zinc-100 rounded-xl p-6 sm:p-8 space-y-6" id="ranking-clusters-section">
         <div className="flex items-center space-x-2 border-b border-zinc-100 pb-3">
           <TrendingUp size={16} className="text-zinc-400" />
-          <h3 className="text-xs font-mono tracking-wider text-zinc-400 uppercase font-semibold">Professional Focus Areas</h3>
+          <h3 className="text-xs font-mono tracking-wider text-zinc-400 uppercase font-semibold">What I do</h3>
         </div>
         
         <p className="text-xs text-zinc-500 leading-relaxed font-sans">
-          Here are the main areas I focus on when building web software and creative designs:
+          The main things I work on:
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-left" id="semantic-clusters-grid">
@@ -85,14 +85,14 @@ export function HomeView({ navigate }: HomeViewProps) {
             <span className="text-[10px] font-mono font-semibold uppercase text-zinc-400 block mb-1">Focus #3</span>
             <span className="text-sm font-sans font-bold text-zinc-850">AI Tooling &amp; Integrations</span>
             <p className="text-xs text-zinc-500 mt-1 leading-normal">
-              Connecting generative artificial intelligence models to help automate apps and make things easier for users.
+              Adding AI features that make products easier to use.
             </p>
           </div>
           <div className="border border-zinc-100 p-4 rounded-lg bg-[#fafafa]/50 hover:bg-zinc-50 transition-colors">
             <span className="text-[10px] font-mono font-semibold uppercase text-zinc-400 block mb-1">Focus #4</span>
-            <span className="text-sm font-sans font-bold text-zinc-850">Fintech Web Systems</span>
+            <span className="text-sm font-sans font-bold text-zinc-850">Education and Community Products</span>
             <p className="text-xs text-zinc-500 mt-1 leading-normal">
-              Designing visually clear web interfaces and dashboard states to represent transaction feeds and balances.
+              Building submission, attendance and builder community products with honest proof and clean interfaces.
             </p>
           </div>
         </div>
@@ -103,13 +103,13 @@ export function HomeView({ navigate }: HomeViewProps) {
         <div className="flex justify-between items-baseline border-b border-zinc-100 pb-4">
           <h3 className="text-sm font-mono uppercase tracking-wider text-zinc-500 font-semibold flex items-center gap-1.5">
             <span className="h-1.5 w-1.5 rounded-full bg-zinc-900"></span>
-            Featured Case Studies
+            Featured projects
           </h3>
           <button 
             onClick={() => navigate('/projects')}
             className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors flex items-center space-x-1"
           >
-            <span>All Case Studies ({PROJECTS.length})</span>
+            <span>All projects ({PROJECTS.length})</span>
             <ArrowRight size={12} />
           </button>
         </div>
@@ -171,13 +171,13 @@ export function HomeView({ navigate }: HomeViewProps) {
         <div className="flex justify-between items-baseline border-b border-zinc-100 pb-4">
           <h3 className="text-sm font-mono uppercase tracking-wider text-zinc-500 font-semibold flex items-center gap-1.5">
             <span className="h-1.5 w-1.5 rounded-full bg-zinc-900"></span>
-            Aviation of Thought (Core Articles)
+            Recent posts
           </h3>
           <button 
             onClick={() => navigate('/blog')}
             className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors flex items-center space-x-1"
           >
-            <span>All Articles</span>
+            <span>All posts</span>
             <ArrowRight size={12} />
           </button>
         </div>

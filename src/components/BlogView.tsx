@@ -175,13 +175,13 @@ export function BlogView({ navigate, activeSlug }: BlogViewProps) {
       <div className="space-y-4 border-b border-zinc-100 pb-8" id="blog-header">
         <span className="text-[10px] font-mono uppercase tracking-widest text-zinc-400 font-bold flex items-center gap-1.5">
           <BookMarked size={12} className="text-zinc-500" />
-          KNOWLEDGE CORNER (SEMANTIC POSTS)
+          BLOG
         </span>
         <h1 className="text-3xl sm:text-4xl font-sans font-extrabold text-zinc-900 tracking-tight" id="blog-h1">
-          Aviation of Ideas
+          Blog
         </h1>
         <p className="text-sm sm:text-base text-zinc-500 leading-relaxed font-sans max-w-2xl">
-          Deep investigative essays exploring search engine entity index designs, zero-trust backend systems, dynamic user interface caches, and WebRTC protocols curated by Mustapha Abdulsalam.
+          Plain notes on what I build and what I learn, by Mustapha Abdulsalam (Sabeer).
         </p>
       </div>
 
@@ -233,7 +233,7 @@ export function BlogView({ navigate, activeSlug }: BlogViewProps) {
           onClick={() => navigate('/')}
           className="text-xs font-mono text-zinc-400 hover:text-zinc-950 transition-colors"
         >
-          ← Return to Core Entity Directory
+          ← Back home
         </button>
       </section>
     </div>

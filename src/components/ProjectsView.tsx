@@ -86,7 +86,7 @@ export function ProjectsView({ navigate }: ProjectsViewProps) {
                 </div>
                 
                 <span className="text-xs font-mono text-zinc-400 group-hover:text-zinc-950 duration-200 transition-colors flex items-center gap-1 text-right shrink-0">
-                  Inspect System Flow <ArrowRight size={13} />
+                  See project <ArrowRight size={13} />
                 </span>
               </div>
             </div>
@@ -97,13 +97,13 @@ export function ProjectsView({ navigate }: ProjectsViewProps) {
       {/* Internal Link to Contact SEO Hub */}
       <section className="bg-zinc-50 border border-zinc-100 p-6 rounded-xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4" id="list-cta-hub">
         <p className="text-xs text-zinc-500 font-sans max-w-md leading-relaxed">
-          Need custom integrations? Mustapha "Sabeer" Abdulsalam builds bespoke transactional channels, telecom architectures, and generative AI state handlers.
+          Want to build something together? Mustapha Abdulsalam (Sabeer) builds clean web and AI products.
         </p>
         <button 
           onClick={() => navigate('/contact')}
           className="text-xs font-mono font-semibold text-zinc-950 hover:underline flex items-center gap-1.5 whitespace-nowrap"
         >
-          Open Backlinks Hub <ArrowRight size={12} />
+          Contact me <ArrowRight size={12} />
         </button>
       </section>
     </div>

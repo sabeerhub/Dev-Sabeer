@@ -63,20 +63,16 @@ export function SeoHead({ title, description, path, project, blogPost }: SeoProp
       },
       "url": "https://sabeer-ai.vercel.app",
       "sameAs": [
-        "https://linkedin.com/in/masabeer",
+        "https://www.linkedin.com/in/masabeer/",
+        "https://x.com/_svbeer",
         "https://github.com/sabeerhub",
-        "https://medium.com/@masabeer",
-        "https://x.com/_msabeer_",
-        "https://youtube.com/@sabeer-io",
-        "https://instagram.com/_m.sabeer_",
-        "https://tiktok.com/@_m.sabeer_",
-        "https://t.me/sabeer_xt"
+        "https://dev.to/sabeer"
       ],
       "knowsAbout": [
         "Frontend Engineering",
         "Artificial Intelligence",
         "Web Development",
-        "Fintech Systems",
+        "Education Products",
         "Prompt engineer",
         "graphics designer",
         "content creator"

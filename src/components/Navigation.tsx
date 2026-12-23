@@ -10,11 +10,11 @@ export function Navigation({ currentPath }: NavigationProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
-    { name: 'Core', path: '/' },
-    { name: 'About Entity', path: '/about' },
-    { name: 'Projects Graph', path: '/projects' },
-    { name: 'Semantic Blog', path: '/blog' },
-    { name: 'Backlink Hub', path: '/contact' }
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about' },
+    { name: 'Projects', path: '/projects' },
+    { name: 'Blog', path: '/blog' },
+    { name: 'Contact', path: '/contact' }
   ];
 
   return (
@@ -28,7 +28,6 @@ export function Navigation({ currentPath }: NavigationProps) {
               className="flex items-center space-x-2 text-zinc-900 font-sans tracking-tight md:text-lg font-semibold hover:opacity-80 transition-opacity"
               id="brand-logo"
             >
-              <span className="inline-block h-2.5 w-2.5 bg-zinc-950 rounded-sm shrink-0" />
               <span>Sabeer-Verse</span>
             </Link>
           </div>
