@@ -1,10 +1,10 @@
 export interface Project {
-  id: string; // url slug e.g. "zero-bank"
-  path: string; // /projects/zero-bank
+  id: string; // url slug e.g. "submitiv"
+  path: string; // /projects/submitiv
   title: string;
   tagline: string;
   description: string;
-  category: "Fintech" | "Telecom" | "AI Systems" | "Real-Time Systems" | "SaaS Core" | "Fintech / Payments";
+  category: string;
   featured: boolean;
   metaTitle: string;
   metaDesc: string;
