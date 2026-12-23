@@ -26,17 +26,17 @@ export function AppLayout({ children }: AppLayoutProps) {
   let currentProject = undefined;
   let activeBlogPost = undefined;
   let activePageTitle = "Mustapha Abdulsalam (Sabeer) | Frontend Developer & AI Builder";
-  let activePageDesc = "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, fintech systems, and modern digital experiences.";
+  let activePageDesc = "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, clean web products for builders, students and lecturers.";
 
   if (normalizedPath === '/' || normalizedPath === '/index.html') {
     activePageTitle = "Mustapha Abdulsalam (Sabeer) | Frontend Developer & AI Builder";
-    activePageDesc = "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, fintech systems, and modern digital experiences.";
+    activePageDesc = "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, clean web products for builders, students and lecturers.";
   } else if (normalizedPath === '/about') {
     activePageTitle = "About Mustapha Sabeer Abdulsalam | Sabeer-Verse";
-    activePageDesc = "Biography, experience, and professional focus of Mustapha Sabeer Abdulsalam.";
+    activePageDesc = "About, experience, and professional focus of Mustapha Sabeer Abdulsalam.";
   } else if (normalizedPath === '/projects') {
     activePageTitle = "Projects | Sabeer-Verse";
-    activePageDesc = "Explore Sabeer's software projects: Zero Bank, Virtual Topup, Connect Call, and other developer tools.";
+    activePageDesc = "Explore Sabeer's software projects: Submitiv, Qovu, DevsKnot, Ask, ConnectCall Pro and HUSH.";
   } else if (normalizedPath.startsWith('/projects/')) {
     const slug = normalizedPath.substring('/projects/'.length);
     const resolvedProj = PROJECTS.find(p => p.id === slug);
@@ -88,20 +88,16 @@ export function AppLayout({ children }: AppLayoutProps) {
         },
         "url": "https://sabeer-ai.vercel.app",
         "sameAs": [
-          "https://linkedin.com/in/masabeer",
+          "https://www.linkedin.com/in/masabeer/",
+          "https://x.com/_svbeer",
           "https://github.com/sabeerhub",
-          "https://medium.com/@masabeer",
-          "https://x.com/_msabeer_",
-          "https://youtube.com/@sabeer-io",
-          "https://instagram.com/_m.sabeer_",
-          "https://tiktok.com/@_m.sabeer_",
-          "https://t.me/sabeer_xt"
+          "https://dev.to/sabeer"
         ],
         "knowsAbout": [
           "Frontend Engineering",
           "Artificial Intelligence",
           "Web Development",
-          "Fintech Systems",
+          "Education Products",
           "Prompt engineer",
           "graphics designer",
           "content creator"
@@ -155,85 +151,18 @@ export function AppLayout({ children }: AppLayoutProps) {
           
           {/* Linked indices grid */}
           <div className="flex flex-wrap justify-center gap-6 text-[10px] font-mono text-zinc-400 uppercase tracking-widest pb-4" id="footer-directory-indexes">
-            <Link href="/" className="hover:text-zinc-900 transition-colors">Core [Home]</Link>
-            <Link href="/about" className="hover:text-zinc-900 transition-colors">Biography</Link>
-            <Link href="/projects" className="hover:text-zinc-900 transition-colors">Software Directory</Link>
-            <Link href="/blog" className="hover:text-zinc-900 transition-colors">Aviation Thoughts</Link>
-            <Link href="/contact" className="hover:text-zinc-900 transition-colors">Backlink Hub</Link>
+            <Link href="/" className="hover:text-zinc-900 transition-colors">Home</Link>
+            <Link href="/about" className="hover:text-zinc-900 transition-colors">About</Link>
+            <Link href="/projects" className="hover:text-zinc-900 transition-colors">Projects</Link>
+            <Link href="/blog" className="hover:text-zinc-900 transition-colors">Blog</Link>
+            <Link href="/contact" className="hover:text-zinc-900 transition-colors">Contact</Link>
           </div>
 
           <p className="text-xs text-zinc-450 font-sans leading-relaxed">
-            Authorized Web Identity: Mustapha &ldquo;Sabeer&rdquo; Abdulsalam (<span className="text-zinc-650 font-medium">Sabeer-Verse</span>)
+            Mustapha Abdulsalam (Sabeer) · Founder, Sabeer Verse · Nigeria
           </p>
-          
-          <div className="flex justify-center items-center space-x-2 text-[10px] font-mono text-zinc-400" id="footer-authenticity-credits">
-            <span>Graph Registry: #4bfed8e0-42ae-4c94-88f9-9a836b5189ec</span>
-            <span>•</span>
-            <button 
-              onClick={() => setShowInspector(!showInspector)} 
-              className="text-zinc-600 hover:text-zinc-900 font-bold underline flex items-center space-x-1"
-            >
-              <FileJson size={10} />
-              <span>{showInspector ? "Fold JSON-LD" : "Inspect Google Graph Schema"}</span>
-            </button>
-          </div>
         </div>
       </footer>
-
-      {/* Collapsible Live Google Entity JSON-LD Inspector Panel */}
-      {showInspector && (
-        <div className="fixed bottom-0 right-0 left-0 z-50 bg-white border-t border-zinc-200 shadow-2xl animate-slideUp font-mono text-left max-w-4xl mx-auto rounded-t-xl" id="google-entity-inspector-sheet">
-          <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100">
-            <div className="flex items-center space-x-2">
-              <span className="relative flex h-2 w-2">
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
-              </span>
-              <span className="text-xs font-bold text-zinc-900">ACTIVE GOOGLE ENTITY SCHEMA (JSON-LD)</span>
-            </div>
-            <div className="flex items-center space-x-4">
-              <button
-                onClick={handleCopySchemaObj}
-                className="text-xs text-zinc-600 hover:text-zinc-900 font-bold flex items-center space-x-1 border border-zinc-250 px-2.5 py-1 rounded bg-zinc-50"
-              >
-                {copiedIndex ? (
-                  <>
-                    <CheckCircle size={11} className="text-emerald-500" />
-                    <span>COPIED DATA</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy size={11} />
-                    <span>COPY GRAPH</span>
-                  </>
-                )}
-              </button>
-              <button 
-                onClick={() => setShowInspector(false)}
-                className="text-zinc-400 hover:text-zinc-900 text-xs font-bold p-1 hover:bg-zinc-50 rounded"
-              >
-                CLOSE [X]
-              </button>
-            </div>
-          </div>
-
-          <div className="p-6 overflow-y-auto max-h-64 text-[11px] text-zinc-700 bg-zinc-950 text-emerald-400 scrollbar-thin">
-            <pre className="whitespace-pre-wrap select-all">{activeSchemaJson}</pre>
-          </div>
-
-          <div className="px-6 py-3 border-t border-zinc-100 bg-zinc-50 flex justify-between items-center text-[10px] text-zinc-500">
-            <span>Direct crawl target: Mustapha Abdulsalam, alternateName: Sabeer, brand: Sabeer-Verse</span>
-            <a 
-              href="https://validator.schema.org/" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="font-bold hover:text-zinc-900 flex items-center space-x-1"
-            >
-              <span>Validate via Schema.org Validator</span>
-              <ExternalLink size={9} />
-            </a>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

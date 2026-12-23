@@ -6,9 +6,11 @@ import { AppLayout } from "./AppLayout";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
+  metadataBase: new URL("https://sabeer-ai.vercel.app"),
+  alternates: { canonical: "/" },
   title: "Mustapha Abdulsalam (Sabeer) | Frontend Developer & AI Builder",
-  description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, fintech systems, and modern digital experiences.",
-  keywords: "Mustapha Abdulsalam, Sabeer, Sabeer-Verse, Frontend Developer, AI Builder, Nigerian, Prompt engineer, graphics designer, content creator, web development, fintech systems",
+  description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse from Nigeria. He builds AI-powered web applications, clean web products for builders, students and lecturers.",
+  keywords: "Mustapha Abdulsalam, Sabeer, Sabeer-Verse, Frontend Developer, AI Builder, Nigerian, Prompt engineer, graphics designer, content creator, web development, education and community products",
   authors: [{ name: "Mustapha Abdulsalam" }],
   robots: {
     index: true,
@@ -16,7 +18,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Mustapha Abdulsalam (Sabeer) | Frontend Developer & AI Builder",
-    description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse, building AI-powered web applications, fintech systems, and modern digital products.",
+    description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse, building AI-powered web applications, clean web products for builders, students and lecturers.",
     url: "https://sabeer-ai.vercel.app",
     siteName: "Sabeer-Verse",
     locale: "en_NG",
@@ -25,8 +27,8 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mustapha Abdulsalam (Sabeer) | Frontend Developer & AI Builder",
-    description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse, building AI-powered web applications, fintech systems, and modern digital products.",
-    creator: "@_msabeer_",
+    description: "Mustapha Abdulsalam (Sabeer) is a Frontend Developer, AI Builder, and Founder of Sabeer-Verse, building AI-powered web applications, clean web products for builders, students and lecturers.",
+    creator: "@_svbeer",
   },
   other: {
     "google-site-verification": "nMvia17foXF63m1rRA3LQjeX2dTAyhd3uP3FqqD87uA",
@@ -64,20 +66,16 @@ export default function RootLayout({
               },
               "url": "https://sabeer-ai.vercel.app",
               "sameAs": [
-                "https://linkedin.com/in/masabeer",
+                "https://www.linkedin.com/in/masabeer/",
+                "https://x.com/_svbeer",
                 "https://github.com/sabeerhub",
-                "https://medium.com/@masabeer",
-                "https://x.com/_msabeer_",
-                "https://youtube.com/@sabeer-io",
-                "https://instagram.com/_m.sabeer_",
-                "https://tiktok.com/@_m.sabeer_",
-                "https://t.me/sabeer_xt"
+                "https://dev.to/sabeer"
               ],
               "knowsAbout": [
                 "Frontend Engineering",
                 "Artificial Intelligence",
                 "Web Development",
-                "Fintech Systems",
+                "Education Products",
                 "Prompt engineer",
                 "graphics designer",
                 "content creator"
